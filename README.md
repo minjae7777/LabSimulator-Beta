@@ -73,7 +73,7 @@ LabSimulator 베타는 실험 전 시뮬레이션, 실험 중 측정값 기록, 
 
 프로젝트는 개발 중입니다. 현재 화면과 기능은 기기별로 다를 수 있으며, 실험 모델과 계산은 근거 자료를 통한 지속적인 검토가 필요합니다. 오류 제보, 교육 내용과 계산 검토, 접근성 개선, 번역과 코드 기여를 환영합니다.
 
-소스 코드와 프로젝트 자체 제작 자산의 저작권은 권리자가 보유하며, 별도 허락 없는 상업적 이용은 허용하지 않습니다. 모델, 텍스처, 이미지, 아이콘과 카탈로그 JSON 텍스트 등 자체 제작 비코드 자산은 GitHub 외부에서의 재배포에도 별도 허락이 필요합니다. 공개 저장소에 포함되는 경우 GitHub 서비스 내 열람과 포크에는 GitHub 약관이 적용됩니다. 서드파티 자료는 각자의 라이선스를 따르며 `THIRD_PARTY_NOTICES.md`에 정리되어 있습니다.
+소스 코드와 프로젝트가 직접 제작한 모델, 텍스처, 이미지, 아이콘 및 카탈로그 JSON 텍스트는 MIT 라이선스를 따릅니다. 상업적 이용과 재배포가 가능하며, 저작권 및 라이선스 고지를 유지해야 합니다. 서드파티 자료는 각자의 라이선스를 따르며 `THIRD_PARTY_NOTICES.md`에 정리되어 있습니다.
 
 ## Third-party resources
 
@@ -81,8 +81,7 @@ Bundled third-party materials (fonts, icons, hazard pictograms, and a conversion
 
 ## License
 
-- Project-owned source code: [all rights reserved](LICENSE); commercial use requires prior permission.
-- Project-made non-code assets (3D models, textures, images, icons, and catalog JSON text): all rights reserved; redistribution and commercial use require separate permission. When included in a public repository, viewing and forking through GitHub are governed by GitHub’s terms.
+- Project-owned source code and project-made non-code assets (3D models, textures, images, icons, and catalog JSON text): [MIT License](LICENSE).
 - Third-party materials retain their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Catalog numbers are examples or literature values, not verified laboratory data.

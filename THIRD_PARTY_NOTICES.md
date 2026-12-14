@@ -27,7 +27,7 @@ LabSimulator bundles the third-party materials listed below. Each remains under 
 
 ## Project-made assets
 
-These project-made assets are subject to the project rights notice. All rights are reserved; redistribution and commercial use require separate permission. Viewing and forking assets included in a public GitHub repository are governed by GitHub’s terms; see the [README](README.md#license):
+These project-made assets are covered by the [MIT License](LICENSE); third-party materials listed above retain their own licenses:
 
 - 3D models: `App/Resources/Models/*.usdz`, `LabSpace/Resources/*.usdz`, and the test fixture `LabSimulatorTests/FlaskReleaseFixture.usdz`.
 - Solid-color EXR textures (`color_595959.exr`, `color_262626.exr`) and `FabricWeave.png` embedded in those models.

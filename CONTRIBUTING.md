@@ -16,4 +16,4 @@ Open an issue describing the problem, the affected experiment or platform, and t
 
 Please keep discussion respectful and constructive. Do not include private measurements, credentials, or personal information in issues and pull requests.
 
-Before submitting code or assets, discuss the rights needed for the contribution with the maintainers. The project’s rights notice and third-party licenses are described in LICENSE and THIRD_PARTY_NOTICES.md.
+Project-owned code and assets are provided under the MIT License. By submitting a contribution for inclusion, you agree to license your contribution under the MIT License and confirm that you have the right to do so. Identify third-party materials and their applicable licenses in your pull request; see THIRD_PARTY_NOTICES.md.

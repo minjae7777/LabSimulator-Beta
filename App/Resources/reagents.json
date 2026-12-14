@@ -1,0 +1,762 @@
+{
+  "products": [
+    {
+      "cas": "471-34-1",
+      "formula": "CaCO3",
+      "id": "calcium-carbonate",
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 100.0869
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 100.09
+      },
+      "nameKo": "탄산칼슘",
+      "properties": {}
+    }
+  ],
+  "reagents": [
+    {
+      "aliasesKo": [],
+      "cas": "7732-18-5",
+      "formula": "H2O",
+      "id": "water",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 18.0153
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 18.02
+      },
+      "nameKo": "증류수",
+      "notes": "밀도는 온도에 따라 달라지므로 실제 수온에 해당하는 값을 사용하세요",
+      "pKa": null,
+      "properties": {
+        "density": {
+          "alternatives": [],
+          "needsConfirmation": false,
+          "qualifier": null,
+          "source": "literature",
+          "sourceDetail": "물의 밀도 근사값(25 ℃, 0.99705 g/mL; https://chem.libretexts.org/Courses/Shasta_College/General_Chemistry_1A_and1B/23%3A_Appendices/23.05%3A_Appendix_E-_Water_Properties)",
+          "unit": "g/cm³",
+          "upperValue": null,
+          "value": 0.99705
+        }
+      },
+      "purity": null,
+      "usages": [
+        {
+          "description": "부피 기구 검정",
+          "week": 2
+        },
+        {
+          "description": "용액 제조, 침전 세척",
+          "week": 3
+        },
+        {
+          "description": "용액 제조",
+          "week": 4
+        },
+        {
+          "description": "용액 제조·희석",
+          "week": 5
+        },
+        {
+          "description": "용액 제조, 대조군",
+          "week": 6
+        },
+        {
+          "description": "용해·희석",
+          "week": 7
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "10043-52-4",
+      "formula": "CaCl2",
+      "id": "calcium-chloride",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 110.984
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 110.99
+      },
+      "nameKo": "염화칼슘",
+      "notes": "",
+      "pKa": null,
+      "properties": {},
+      "purity": {
+        "alternatives": [],
+        "needsConfirmation": false,
+        "qualifier": "이상",
+        "source": "appDefault",
+        "sourceDetail": "순도 95.0 % 이상 예시값이며 사용자의 시약 라벨을 확인하세요",
+        "unit": "%",
+        "upperValue": null,
+        "value": 95.0
+      },
+      "usages": [
+        {
+          "description": "침전 반응의 반응물",
+          "week": 3
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "497-19-8",
+      "formula": "Na2CO3",
+      "id": "sodium-carbonate",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 105.9884
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 105.99
+      },
+      "nameKo": "탄산나트륨",
+      "notes": "",
+      "pKa": null,
+      "properties": {},
+      "purity": {
+        "alternatives": [],
+        "needsConfirmation": false,
+        "qualifier": "이상",
+        "source": "appDefault",
+        "sourceDetail": "순도 99.0 % 이상 예시값이며 사용자의 시약 라벨을 확인하세요",
+        "unit": "%",
+        "upperValue": null,
+        "value": 99.0
+      },
+      "usages": [
+        {
+          "description": "침전 반응의 반응물",
+          "week": 3
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "1310-73-2",
+      "formula": "NaOH",
+      "id": "naoh",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 39.9971
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 40.0
+      },
+      "nameKo": "수산화나트륨",
+      "notes": "",
+      "pKa": null,
+      "properties": {},
+      "purity": {
+        "alternatives": [],
+        "needsConfirmation": false,
+        "qualifier": "이상",
+        "source": "appDefault",
+        "sourceDetail": "순도 97.0 % 이상 예시값이며 사용자의 시약 라벨을 확인하세요",
+        "unit": "%",
+        "upperValue": null,
+        "value": 97.0
+      },
+      "usages": [
+        {
+          "description": "적정액",
+          "week": 4
+        },
+        {
+          "description": "적정액",
+          "week": 5
+        },
+        {
+          "description": "완충 용액에 가하는 염기",
+          "week": 6
+        }
+      ]
+    },
+    {
+      "aliasesKo": [
+        "KHP"
+      ],
+      "cas": "877-24-7",
+      "formula": "KHC8H4O4",
+      "id": "khp",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "literature",
+            "value": 204.22
+          },
+          {
+            "source": "chemicals",
+            "value": 204.2212
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 204.22
+      },
+      "nameKo": "프탈산수소칼륨",
+      "notes": "몰질량 204.22는 IUPAC 표준 원자량 기준 화학식량과 같은 값",
+      "pKa": {
+        "alternatives": [],
+        "needsConfirmation": true,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "Hamer & Acree (1945), Second Dissociation Constant of o-Phthalic Acid and Related pH Values of Phthalate Buffers from 0° to 60° C, J. Res. NBS 35, 표 8, 25℃ 평균, NBS Research Paper RP1678",
+        "unit": "",
+        "upperValue": null,
+        "value": 5.4083
+      },
+      "properties": {},
+      "purity": {
+        "alternatives": [],
+        "needsConfirmation": false,
+        "qualifier": "범위",
+        "source": "appDefault",
+        "sourceDetail": "순도 범위 예시값이며 사용자의 시약 라벨을 확인하세요",
+        "unit": "%",
+        "upperValue": 100.2,
+        "value": 99.5
+      },
+      "usages": [
+        {
+          "description": "산-염기 적정의 1차 표준물질",
+          "week": 4
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "64-19-7",
+      "formula": "CH3COOH",
+      "id": "acetic-acid",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 60.052
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 60.05
+      },
+      "nameKo": "아세트산",
+      "notes": "순도와 밀도는 예시값이므로 시약 라벨 확인이 필요함",
+      "pKa": {
+        "alternatives": [],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "25 ℃ 문헌값",
+        "unit": "",
+        "upperValue": null,
+        "value": 4.76
+      },
+      "properties": {
+        "density": {
+          "alternatives": [],
+          "needsConfirmation": true,
+          "qualifier": null,
+          "source": "assumption",
+          "sourceDetail": "일반적인 빙초산 밀도로 가정한 값이며 시약 라벨을 확인하세요",
+          "unit": "g/mL",
+          "upperValue": null,
+          "value": 1.05
+        }
+      },
+      "purity": {
+        "alternatives": [],
+        "needsConfirmation": true,
+        "qualifier": "이상",
+        "source": "appDefault",
+        "sourceDetail": "순도 99.0 % 이상 예시값이며 사용자의 시약 라벨을 확인하세요",
+        "unit": "%",
+        "upperValue": null,
+        "value": 99.0
+      },
+      "usages": [
+        {
+          "description": "완충 용액 실험의 시료 성분",
+          "week": 5
+        },
+        {
+          "description": "완충 용액의 산 성분",
+          "week": 6
+        }
+      ]
+    },
+    {
+      "aliasesKo": [
+        "초산나트륨"
+      ],
+      "cas": "127-09-3",
+      "formula": "CH3COONa",
+      "id": "sodium-acetate",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 82.0338
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 82.03
+      },
+      "nameKo": "아세트산나트륨",
+      "notes": "초산나트륨과 아세트산나트륨은 같은 물질의 다른 표기",
+      "pKa": null,
+      "properties": {},
+      "purity": {
+        "alternatives": [],
+        "needsConfirmation": false,
+        "qualifier": "이상",
+        "source": "appDefault",
+        "sourceDetail": "순도 98.0 % 이상 예시값이며 사용자의 시약 라벨을 확인하세요",
+        "unit": "%",
+        "upperValue": null,
+        "value": 98.0
+      },
+      "usages": [
+        {
+          "description": "완충 용액 실험의 시료 성분",
+          "week": 5
+        },
+        {
+          "description": "완충 용액의 짝염기 성분",
+          "week": 6
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "7647-01-0",
+      "formula": "HCl",
+      "id": "hcl",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 36.4609
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 36.46
+      },
+      "nameKo": "염산",
+      "notes": "원액 농도는 확인되지 않음. 시판 진한 염산은 보통 약 12 M이며 시약 라벨 확인이 필요함",
+      "pKa": null,
+      "properties": {
+        "concentration": {
+          "alternatives": [],
+          "needsConfirmation": true,
+          "qualifier": null,
+          "source": "assumption",
+          "sourceDetail": "시판 진한 염산은 보통 35~37 %(약 12 M)이나 제품마다 다르므로 시약 라벨을 확인하세요",
+          "unit": "M",
+          "upperValue": null,
+          "value": null
+        }
+      },
+      "purity": null,
+      "usages": [
+        {
+          "description": "완충 용액에 가하는 산",
+          "week": 6
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "77-09-8",
+      "formula": "C20H14O4",
+      "id": "phenolphthalein",
+      "indicator": {
+        "colorHigh": "자홍색",
+        "colorLow": "무색",
+        "colorSource": "literature",
+        "colorSourceDetail": "일반적인 색 변화 문헌값(무색 → 분홍/자홍색)",
+        "colorTable": null,
+        "needsConfirmation": false,
+        "rangeHigh": 10.0,
+        "rangeLow": 8.2,
+        "source": "literature"
+      },
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 318.3228
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 318.32
+      },
+      "nameKo": "페놀프탈레인",
+      "notes": "변색 범위 pH 8.2~10는 일반적인 문헌값이며 자료에 따라 약간 다름. 색은 무색(산성~중성)에서 분홍/자홍색(염기성)으로 변함",
+      "pKa": null,
+      "properties": {
+        "solutionPercent": {
+          "alternatives": [],
+          "needsConfirmation": false,
+          "qualifier": null,
+          "source": "appDefault",
+          "sourceDetail": "지시약 용액 농도 1 % 예시값이며 사용자의 시약 라벨을 확인하세요",
+          "unit": "%",
+          "upperValue": null,
+          "value": 1
+        }
+      },
+      "purity": null,
+      "usages": [
+        {
+          "description": "산-염기 적정 지시약",
+          "week": 4
+        },
+        {
+          "description": "산-염기 적정 지시약",
+          "week": 5
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "547-58-0",
+      "formula": "C14H14N3NaO3S",
+      "id": "methyl-orange",
+      "indicator": {
+        "colorHigh": "황색",
+        "colorLow": "적색",
+        "colorSource": "literature",
+        "colorSourceDetail": "일반적인 색 변화 문헌값(적색(산성) → 황색(염기성))",
+        "colorTable": null,
+        "needsConfirmation": false,
+        "rangeHigh": 4.4,
+        "rangeLow": 3.1,
+        "source": "literature"
+      },
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 327.334
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량(나트륨염, CAS 547-58-0)",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 327.33
+      },
+      "nameKo": "메틸오렌지",
+      "notes": "변색 범위 pH 3.1~4.4는 일반적인 문헌값이며 자료에 따라 약간 다름. 색은 적색(산성)에서 황색(염기성)으로 변함",
+      "pKa": null,
+      "properties": {
+        "solutionPercent": {
+          "alternatives": [],
+          "needsConfirmation": false,
+          "qualifier": null,
+          "source": "appDefault",
+          "sourceDetail": "지시약 용액 농도 0.1 % 예시값이며 사용자의 시약 라벨을 확인하세요",
+          "unit": "%",
+          "upperValue": null,
+          "value": 0.1
+        }
+      },
+      "purity": null,
+      "usages": [
+        {
+          "description": "산-염기 적정 지시약",
+          "week": 5
+        }
+      ]
+    },
+    {
+      "aliasesKo": [
+        "만능지시약"
+      ],
+      "cas": null,
+      "formula": null,
+      "id": "universal-indicator",
+      "indicator": {
+        "colorHigh": null,
+        "colorLow": null,
+        "colorSource": "literature",
+        "colorTable": [
+          {
+            "color": "빨강(분홍)",
+            "pH": "3 이하"
+          },
+          {
+            "color": "주황 → 노랑",
+            "pH": "3 ~ 6"
+          },
+          {
+            "color": "초록",
+            "pH": "7"
+          },
+          {
+            "color": "파랑",
+            "pH": "8 ~ 11"
+          },
+          {
+            "color": "보라(남색)",
+            "pH": "11 이상"
+          }
+        ],
+        "needsConfirmation": true,
+        "rangeHigh": null,
+        "rangeLow": null,
+        "source": "literature"
+      },
+      "molarMass": null,
+      "nameKo": "범용지시약",
+      "notes": "색-pH 대응은 일반적인 대응이며 제품마다 다름",
+      "pKa": null,
+      "properties": {},
+      "purity": null,
+      "usages": [
+        {
+          "description": "pH 영역 확인용 지시약",
+          "week": 6
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "7722-64-7",
+      "formula": "KMnO4",
+      "id": "kmno4",
+      "indicator": null,
+      "molarMass": null,
+      "nameKo": "과망간산칼륨",
+      "notes": "실제 농도는 표준화 실험에서 결정한 측정값이므로 시약 데이터에 넣지 않음",
+      "pKa": null,
+      "properties": {
+        "labelConcentration": {
+          "alternatives": [],
+          "needsConfirmation": false,
+          "qualifier": null,
+          "source": "appDefault",
+          "sourceDetail": "N/10 예시값이며 사용자의 시약 라벨을 확인하세요",
+          "unit": "N",
+          "upperValue": null,
+          "value": 0.1
+        },
+        "labelFactor": {
+          "alternatives": [],
+          "needsConfirmation": false,
+          "qualifier": null,
+          "source": "appDefault",
+          "sourceDetail": "Factor 1.000 예시값이며 사용자의 시약 라벨을 확인하세요",
+          "unit": "",
+          "upperValue": null,
+          "value": 1.0
+        },
+        "permanganateToReductantRatio": {
+          "alternatives": [],
+          "needsConfirmation": false,
+          "qualifier": null,
+          "source": "literature",
+          "sourceDetail": "균형 반응식 기준 화학량론비(2 MnO₄⁻ : 5 C₂O₄²⁻, 2 MnO₄⁻ : 5 H₂O₂)",
+          "unit": "mol/mol",
+          "upperValue": null,
+          "value": 0.4
+        }
+      },
+      "purity": null,
+      "usages": [
+        {
+          "description": "산화제·자체 지시약",
+          "week": 7
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "62-76-0",
+      "formula": "Na2C2O4",
+      "id": "sodium-oxalate",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 133.9985
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 134.0
+      },
+      "nameKo": "옥살산나트륨",
+      "notes": "KMnO₄ 표준화용 1차 표준물질",
+      "pKa": null,
+      "properties": {},
+      "purity": null,
+      "usages": [
+        {
+          "description": "KMnO₄ 표준화용 1차 표준물질",
+          "week": 7
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "7664-93-9",
+      "formula": "H2SO4",
+      "id": "sulfuric-acid",
+      "indicator": null,
+      "molarMass": null,
+      "nameKo": "황산",
+      "notes": "",
+      "pKa": null,
+      "properties": {
+        "concentration": {
+          "alternatives": [],
+          "needsConfirmation": false,
+          "qualifier": null,
+          "source": "appDefault",
+          "sourceDetail": "H₂SO₄ 3 M 예시값이며 사용자의 시약 라벨을 확인하세요",
+          "unit": "M",
+          "upperValue": null,
+          "value": 3
+        }
+      },
+      "purity": null,
+      "usages": [
+        {
+          "description": "산성 조건 조성",
+          "week": 7
+        }
+      ]
+    },
+    {
+      "aliasesKo": [],
+      "cas": "7722-84-1",
+      "formula": "H2O2",
+      "id": "hydrogen-peroxide",
+      "indicator": null,
+      "molarMass": {
+        "alternatives": [
+          {
+            "source": "chemicals",
+            "value": 34.0147
+          }
+        ],
+        "needsConfirmation": false,
+        "qualifier": null,
+        "source": "literature",
+        "sourceDetail": "IUPAC 표준 원자량 기준 화학식량",
+        "unit": "g/mol",
+        "upperValue": null,
+        "value": 34.01
+      },
+      "nameKo": "과산화수소",
+      "notes": "정량 결과는 w/v (%)로 표시하며, 원액의 w/v·w/w 기준은 시약 라벨 확인이 필요함",
+      "pKa": null,
+      "properties": {
+        "concentration": {
+          "alternatives": [],
+          "needsConfirmation": true,
+          "qualifier": null,
+          "source": "appDefault",
+          "sourceDetail": "H₂O₂ 30 % 예시값이며 사용자의 시약 라벨을 확인하세요. 원액의 w/v·w/w 기준도 라벨에서 확인하세요",
+          "unit": "%",
+          "upperValue": null,
+          "value": 30
+        }
+      },
+      "purity": null,
+      "usages": [
+        {
+          "description": "산화·환원 적정의 미지 시료",
+          "week": 7
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

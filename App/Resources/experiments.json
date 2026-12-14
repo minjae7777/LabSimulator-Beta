@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "experiments": [
+    {
+      "week": 2,
+      "title": "부피측정 기구의 검정",
+      "subtitle": "피펫·뷰렛의 정밀도 평가",
+      "lectureTitle": "부피측정 기구의 검정: 피펫·뷰렛의 정밀도 평가",
+      "date": null,
+      "engine": "measurementStats",
+      "engineImplemented": true,
+      "reagentIds": [
+        "water"
+      ]
+    },
+    {
+      "week": 3,
+      "title": "화학양론 실험",
+      "subtitle": "한계반응물과 수득률 결정",
+      "lectureTitle": "화학양론 실험: 한계반응물과 수득률 결정",
+      "date": null,
+      "engine": "stoichiometry",
+      "engineImplemented": true,
+      "reagentIds": [
+        "calcium-chloride",
+        "sodium-carbonate",
+        "water"
+      ]
+    },
+    {
+      "week": 4,
+      "title": "표준용액의 제조와 표준화",
+      "subtitle": "KHP를 이용한 NaOH 농도 결정",
+      "lectureTitle": "표준용액의 제조와 표준화: KHP를 이용한 NaOH 농도 결정",
+      "date": null,
+      "engine": "acidBaseTitration",
+      "engineImplemented": true,
+      "reagentIds": [
+        "naoh",
+        "khp",
+        "phenolphthalein",
+        "water"
+      ]
+    },
+    {
+      "week": 5,
+      "title": "산-염기 적정을 이용한 미지 시료의 농도 결정",
+      "subtitle": "지시약 비교 적정",
+      "lectureTitle": "산-염기 적정을 이용한 미지 시료의 농도 결정: 지시약 비교 적정",
+      "date": null,
+      "engine": "acidBaseTitration",
+      "engineImplemented": true,
+      "reagentIds": [
+        "sodium-acetate",
+        "acetic-acid",
+        "naoh",
+        "phenolphthalein",
+        "methyl-orange",
+        "water"
+      ]
+    },
+    {
+      "week": 6,
+      "title": "완충용액의 제조와 범용지시약을 이용한 pH 영역 확인",
+      "subtitle": null,
+      "lectureTitle": "완충용액의 제조와 범용지시약을 이용한 pH 영역 확인",
+      "date": null,
+      "engine": "buffer",
+      "engineImplemented": true,
+      "reagentIds": [
+        "acetic-acid",
+        "sodium-acetate",
+        "hcl",
+        "naoh",
+        "universal-indicator",
+        "water"
+      ]
+    },
+    {
+      "week": 7,
+      "title": "산화-환원 적정: 과망간산칼륨법",
+      "subtitle": "KMnO₄ 표준화 및 과산화수소 정량",
+      "lectureTitle": "산화-환원 적정: 과망간산칼륨법 (KMnO₄ 표준화 및 과산화수소 정량)",
+      "date": null,
+      "engine": "redoxTitration",
+      "engineImplemented": true,
+      "reagentIds": [
+        "kmno4",
+        "sodium-oxalate",
+        "sulfuric-acid",
+        "hydrogen-peroxide",
+        "water"
+      ]
+    },
+    {
+      "week": 8,
+      "title": "화학평형과 르샤틀리에 원리",
+      "subtitle": null,
+      "lectureTitle": "화학평형과 르샤틀리에 원리",
+      "date": null,
+      "engine": "equilibrium",
+      "engineImplemented": true,
+      "reagentIds": []
+    },
+    {
+      "week": 9,
+      "title": "반응속도론",
+      "subtitle": "반응차수와 활성화에너지 결정",
+      "lectureTitle": "반응속도론: 반응차수와 활성화에너지 결정",
+      "date": null,
+      "engine": "kinetics",
+      "engineImplemented": true,
+      "reagentIds": []
+    },
+    {
+      "week": 10,
+      "title": "열량계를 이용한 반응열(엔탈피) 측정",
+      "subtitle": null,
+      "lectureTitle": "열량계를 이용한 반응열(엔탈피) 측정",
+      "date": null,
+      "engine": "calorimetry",
+      "engineImplemented": true,
+      "reagentIds": []
+    },
+    {
+      "week": 11,
+      "title": "재결정을 이용한 고체 물질의 분리·정제",
+      "subtitle": null,
+      "lectureTitle": "재결정을 이용한 고체 물질의 분리·정제",
+      "date": null,
+      "engine": "recrystallization",
+      "engineImplemented": true,
+      "reagentIds": []
+    },
+    {
+      "week": 12,
+      "title": "금속의 반응성 서열 결정",
+      "subtitle": "치환 반응을 통한 정성적 산화-환원 실험",
+      "lectureTitle": "금속의 반응성 서열 결정: 치환 반응을 통한 정성적 산화-환원 실험",
+      "date": null,
+      "engine": "metalReactivity",
+      "engineImplemented": true,
+      "reagentIds": []
+    },
+    {
+      "week": 13,
+      "title": "기체 법칙 실험",
+      "subtitle": "몰부피 측정 및 이상기체방정식 검증",
+      "lectureTitle": "기체 법칙 실험: 몰부피 측정 및 이상기체방정식 검증",
+      "date": null,
+      "engine": "gasLaws",
+      "engineImplemented": true,
+      "reagentIds": []
+    }
+  ]
+}
